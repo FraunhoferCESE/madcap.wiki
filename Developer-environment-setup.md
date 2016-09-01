@@ -1,9 +1,9 @@
 ## Dev environment setup
 
 ### Git and GitHub 
-1. Download and install Git for Windows. Select the option “Use Git from Git Bash only” on the second screen. Leave other settings to default.
+1. Download and install [Git for Windows](https://git-scm.com/download/win). Select the option “Use Git from Git Bash only” on the second screen. Leave other settings to default.
 1. Create a GitHub account if you do not already have one. Send your username to Lucas.
-1. Create and SSH key for Fraunhofer work. Follow the instructions here: https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
+1. [Create an SSH key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) for Fraunhofer work. 
 1. Run the Git Bash program. It uses Linux bash syntax. It will open in your home folder (C:\users\<YOUR_ID). 
     1. Make a directory to hold your Git repositories – ‘mkdir git’
     1. ‘exit’ Git Bash
@@ -16,8 +16,8 @@ cd Git
 ```
 
 ### Android Studio
-1. Download Java JDK 1.8 or higher: http://www.oracle.com/technetwork/java/javase/downloads/index.html
-1. Download AndroidStudio: https://developer.android.com/studio/index.html
+1. Download [Java JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+1. Download [Android Studio](https://developer.android.com/studio/index.html)
 1. Open Android Studio -> Configure -> SDK Manager. Click the link at the bottom that says "Launch Standalone SDK Manager." 
 1. Leave the SDK manager running, but close Android Studio.
 1. In SDK Manager, make sure the following are installed:
@@ -44,7 +44,7 @@ cd Git
   1. Close Android Studio if open  
 
 ### Checking out the MADCAP project
-1. Start Android Studio and select "Check out project from Version Control" and select "GitHub" from the drop down.
+1. Start Android Studio -> "Check out project from Version Control" -> "GitHub" -> Select the MADCAP project
 1. Follow the prompts to open the project. Android Studio may take some time to compile and build the project the first time.
-1. AndroidStudio may issue a warning about MADCAP not being under VCS. Click the "Add Root" button.
+1. Android Studio may issue a warning about MADCAP not being under VCS. Click the "Add Root" button.
 1. "Open an existing Android Studio project". Navigate to the cloned git repo on your computer and select.
