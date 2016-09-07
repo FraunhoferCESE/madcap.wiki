@@ -10,3 +10,19 @@
 # Analysis USer Interface
 
 * Title Link
+
+# Emulating the AppEngine
+1. Identify your computer's network IP address, e.g., using ipconfig from the command line
+2. Make sure your computer's firewall is open to port 8080
+3. Open the class app/src/main/java/org.fraunhofer.cese.funf_sensor.MyModule. Replace the IP in provideProbeDataSetApi() with your computer's IP
+4. Open the Terminal window in Android Studio, type 'gradlew backend:appengineRun'. The appengine emulator should start.
+5. Make sure that your device has a wifi connection to the same network the dev computer is on
+6. Run the app in debug mode. The Android Monitor tab should show attempts to upload data to the appengine emulator, and the Terminal tab should show the processing of the upload results in the emulator
+
+# Certificates and signing
+* https://developers.google.com/android/guides/client-auth
+* https://developer.android.com/tools/publishing/app-signing.html
+* https://www.jetbrains.com/idea/help/generating-an-apk-in-the-debug-mode.html
+
+# Adding sign-in
+* https://developers.google.com/identity/sign-in/android/start-integrating
