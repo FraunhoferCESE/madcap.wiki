@@ -10,7 +10,7 @@ A good JavaScript tutorial can be found here: https://www.youtube.com/watch?v=fj
 
 * Node.js - Title Link
 
-# Analysis USer Interface
+# Analysis User Interface
 
 * Title Link
 
