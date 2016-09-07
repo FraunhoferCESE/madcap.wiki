@@ -5,6 +5,9 @@
 
 # Backend Development
 
+Node.js and AngularJS require knowledge about the basics of JavaScript.
+A good JavaScript tutorial can be found here: https://www.youtube.com/watch?v=fju9ii8YsGs
+
 * Node.js - Title Link
 
 # Analysis USer Interface
