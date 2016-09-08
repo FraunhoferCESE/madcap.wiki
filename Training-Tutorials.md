@@ -14,7 +14,7 @@ Accesing the Google App Engine with a web-app:
 
 The best way so far to learn this is the manual provided by Google at https://cloud.google.com/appengine/docs/java/webtoolsplatform
 
-IMPORTANT!: The Java Eclipse Web Tool Platform (WTP) plugin has to be installed in Eclipse to create dynamic web-apps 
+IMPORTANT: The Java Eclipse Web Tool Platform (WTP) plugin has to be installed in Eclipse to create dynamic web-apps 
 
 # Analysis User Interface
 
