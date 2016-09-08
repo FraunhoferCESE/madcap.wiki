@@ -10,7 +10,8 @@ A good JavaScript tutorial can be found here: https://www.youtube.com/watch?v=fj
 
 * Node.js Tutorial: https://www.youtube.com/watch?v=xDCKcNBFsuI&index=1&list=PLGLfVvz_LVvSpxyVx5XcprEgvhJ1BzruD
 
-Accesing the Google App Engine with a web-app:
+
+Accessing the Google App Engine with a web-app:
 
 The best way so far to learn this is the manual provided by Google at https://cloud.google.com/appengine/docs/java/webtoolsplatform
 
