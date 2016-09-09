@@ -18,8 +18,6 @@ The best way so far to learn this is the manual provided by Google at https://cl
 
 IMPORTANT: The Java Eclipse Web Tool Platform (WTP) plugin has to be installed in Eclipse to create dynamic web-apps 
 
-Another good tutorial can be found at http://www.ibm.com/developerworks/library/j-gaej1/
-
 # Analysis User Interface
 
 * Title Link
