@@ -49,7 +49,7 @@ cd Git
 1. Go to Help>Install New Software...
 1. Copy https://dl.google.com/eclipse/plugin/4.6 into the field right of the label "Work with:"
 1. Check the checkboxes besides of "Google App Engine Tools for Android", "Google Plugin for Eclipse 4.4/4.5/4.6", "Google App Engine Java SDK" and "Google Web Toolkit SDK". Click next, accept the terms of usage and continue to install the plugins.
-1. Include the Objectify 5 library into Eclips. A download mirror and dependencies for Gradle, maven and other bulid-tools can be found at https://www.versioneye.com/java/com.googlecode.objectify:objectify/5.0.1
+1. Include the Objectify 5 library into Eclipse. A download mirror and dependencies for Gradle, maven and other bulid-tools can be found at https://www.versioneye.com/java/com.googlecode.objectify:objectify/5.0.1
 
 ### Checking out the MADCAP project
 1. Start Android Studio -> "Check out project from Version Control" -> "GitHub" -> Select the MADCAP project
