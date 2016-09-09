@@ -43,6 +43,14 @@ cd Git
      * Else, create new PATH variable with `%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools`
   1. Close Android Studio if open  
 
+### Eclipse including the Google App Engine Plugin
+1. install Eclipse on your computer
+1. Open Eclipse
+1. Go to Help>Install New Software...
+1. Copy https://dl.google.com/eclipse/plugin/4.6 into the field right of the label "Work with:"
+1. Check the checkboxes besides of "Google App Engine Tools for Android", "Google Plugin for Eclipse 4.4/4.5/4.6", "Google App Engine Java SDK" and "Google Web Toolkit SDK". Click next, accept the terms of usage and continue to install the plugins.
+1. Include the Objectify 5 library into Eclips. A download mirror and dependencies for Gradle, maven and other bulid-tools can be found at https://www.versioneye.com/java/com.googlecode.objectify:objectify/5.0.1
+
 ### Checking out the MADCAP project
 1. Start Android Studio -> "Check out project from Version Control" -> "GitHub" -> Select the MADCAP project
 1. Follow the prompts to open the project. Android Studio may take some time to compile and build the project the first time.
