@@ -1,0 +1,1 @@
+MADCAP wants to be kept always on, so we need to make sure that the app starts on system boot.
