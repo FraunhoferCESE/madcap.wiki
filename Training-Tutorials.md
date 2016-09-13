@@ -37,5 +37,9 @@ This project uses the Objectify library to access the data on the Google Cloud s
 * https://developer.android.com/tools/publishing/app-signing.html
 * https://www.jetbrains.com/idea/help/generating-an-apk-in-the-debug-mode.html
 
+# Key security
+* https://rammic.github.io/2015/07/28/hiding-secrets-in-android-apps/
+* http://www.androidauthority.com/how-to-hide-your-api-key-in-android-600583/
+
 # Adding sign-in
 * https://developers.google.com/identity/sign-in/android/start-integrating
