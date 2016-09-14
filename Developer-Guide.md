@@ -12,5 +12,6 @@ An issue can be moved to "done" status when:
 * All unit tests pass
 * Unit test coverage for new and changed classes is 100%
 * All changed code has complete Javadoc
+* Any relevant documentation has been updated (e.g., Wiki documentation)
 * The relevant issue numbers are referenced in the Git commit message
 * The code has been merged into 'master' and pushed
