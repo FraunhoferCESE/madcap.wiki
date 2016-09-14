@@ -7,7 +7,7 @@
 
 # Process
 ## Definition of "done" 
-An issue is can be moved to "done" status when:
+An issue can be moved to "done" status when:
 * The code compiles with no errors or warnings
 * All unit tests pass
 * Unit test coverage for new and changed classes is 100%
