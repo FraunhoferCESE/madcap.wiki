@@ -5,8 +5,7 @@
 # Detailed information on features
 * [[App auto start]]
 
-# Process
-## Definition of "done" 
+# Definition of "done" 
 An issue can be moved to "done" status when:
 * The code compiles with no errors or warnings
 * All unit tests pass
