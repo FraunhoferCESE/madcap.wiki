@@ -1,8 +1,4 @@
 * [[Developer Guide]]
-* [[Developer environment setup]]
-* [[Training-Tutorials]]
-* [[Probe Data]]
-* [[Old-Readme]]
 * [[Team]]
 
 # Detailed information on features
