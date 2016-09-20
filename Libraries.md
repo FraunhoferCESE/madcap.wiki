@@ -6,3 +6,5 @@
 * EventBus
 * Otto
 * PathSense
+* AndroidAnnotations
+* LeakCanary
