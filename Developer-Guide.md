@@ -1,6 +1,7 @@
 * [[Developer environment setup]]
 * [[Training-Tutorials]]
 * [[Probe Data]]
+* [[Libraries]]
 
 # Detailed information on features
 * [[App auto start]]
