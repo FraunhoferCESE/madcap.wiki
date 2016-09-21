@@ -1,0 +1,1 @@
+For MADCAP it is very important to know what its user is doing currently. There is the Google Activity Recognition (part of the Play Services), which is used widely. Nevertheless its performance is bad
