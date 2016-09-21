@@ -6,6 +6,8 @@ The Probe has a local Broadcast-Manager (all instanciated in the onEnable-Method
 * PathsenseActivityUpdateBroadcastReceiver receives updates periodically
 * PathsenseDeviceHoldingBroadcastReceiver is independent from the others above and only receives information if the user is holding his phone vertically (e.g. in front of the head) or vertically (e.g. laying on the desk).
 
+![UML - Activity Probe](madcap/uml/ActivityProbe.bmp)
+
 They are started with
 `mApi.requestActivityChanges(PathsenseActivityChangeBroadcastReceiver.class);
         mApi.requestActivityUpdates(PathsenseActivityUpdateBroadcastReceiver.class);
