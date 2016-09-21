@@ -1,5 +1,6 @@
 * [[Developer Guide]]
 * [[Team]]
+
 ## Detailed documentation
-* [[Developer Guide]
+* [[Activity Recognition with Pathsense AwsomeActivity]
 
