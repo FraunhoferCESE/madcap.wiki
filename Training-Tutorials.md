@@ -3,7 +3,8 @@
 * Udacity Android App Development (if you have some expertise in Java) : https://classroom.udacity.com/courses/ud853
 * In dept knowledge directly from Google: https://developer.android.com/training/index.html
 * Unit testing: https://developer.android.com/training/testing/unit-testing/index.html
-* Using Dagger for dependency injection: https://code.tutsplus.com/tutorials/dependency-injection-with-dagger-2-on-android--cms-23345
+* Using Dagger for dependency injection: http://google.github.io/dagger/users-guide.html
+and https://code.tutsplus.com/tutorials/dependency-injection-with-dagger-2-on-android--cms-23345
 
 # Backend Development
 
