@@ -1,4 +1,5 @@
 * [[Developer environment setup]]
+* [[Preparing Smartphones]]
 * [[Training-Tutorials]]
 * [[Probe Data]]
 * [[Libraries]]
