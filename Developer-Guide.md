@@ -5,7 +5,7 @@
 * [[Libraries]]
 
 # Detailed information on features
-* [[App auto start]]
+* [[Madcap Services and Auto start]]
 * [Activity Recognition with Pathsense AwsomeActivity](Activity Recognition with Pathsense AwsomeActivity)
 * [[Sign in with Google Account]]
 * [[Bug report]]
