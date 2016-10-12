@@ -3,6 +3,7 @@ MADCAP wants to be kept always on, so we need to make sure that the app starts o
 Therefore we introduce the following structure.
 
 ![ServicesStructure](https://github.com/FraunhoferCESE/madcap/blob/newAutostartService/uml/ServicesStructure.png)
+
 See from left to right.
 
 1. The OnBootService is being called, every time, when the Device starts. The OnBootService-Class is for handling ON_BOOT_COMPLETED Boadcast from the OnBootCompleteBroadcastManager.
