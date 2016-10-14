@@ -5,6 +5,7 @@
 * Unit testing: https://developer.android.com/training/testing/unit-testing/index.html
 * Using Dagger for dependency injection: http://google.github.io/dagger/users-guide.html
 and https://code.tutsplus.com/tutorials/dependency-injection-with-dagger-2-on-android--cms-23345
+* Using Acra with Cloudant: https://www.toptal.com/android/automated-android-crash-reports-with-acra-and-cloudant
 
 # Backend Development
 
@@ -38,6 +39,7 @@ This project uses the Objectify library to access the data on the Google Cloud s
 * https://developers.google.com/android/guides/client-auth
 * https://developer.android.com/tools/publishing/app-signing.html
 * https://www.jetbrains.com/idea/help/generating-an-apk-in-the-debug-mode.html
+
 
 
 # Key security
