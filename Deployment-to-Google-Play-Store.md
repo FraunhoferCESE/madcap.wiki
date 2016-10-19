@@ -10,3 +10,8 @@ We have a fancy Madcap icon. However devices are getting always higher resolutio
 ## Configuration for Release
 ### Package name
 The package name of Madcap is org.fraunhofer.cese.madcap. This is unique to identify our app. Note that every change to this will cause trouble making Android OS recognizing the app as a different app. Be aware of this.
+### Logging and Debugging
+This should not be available in a app release.
+* Remove all Log methods from the app
+* set `android:debuggable` to false in the manifest file
+* Remove all Debug tracing calls that you added to your code, such as `startMethodTracing()` and `stopMethodTracing()` method calls.
