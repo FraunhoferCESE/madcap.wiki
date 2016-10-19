@@ -5,3 +5,5 @@ Android OS requires a certificate for each installed application which is owned 
 A guide is [here](https://developer.android.com/studio/publish/app-signing.html).
 ### EULA
 We need an End-user License Agreement a lawyer will help us with. With every new release we need to make sure that we have nothing left uncovered since new legal issues might come up during the development process.
+### App Icon
+We have a fancy Madcap icon. However devices are getting always higher resolution these days so we have to look if there is a new optimization to a new resolution available.
