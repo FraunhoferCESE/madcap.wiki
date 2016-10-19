@@ -29,3 +29,9 @@ Before deploying to the Google Play Store make sure to remove everything unneces
 ### Manifest Clean Up and Gradle
 * Remove not needed uses-permission-tags
 * Look for possible updates on Gradle (min-sdk, target-sdk etc.)
+
+## Building the App for Release
+We will build Madcap in Android Studio. A guide how to build an App can be found [here](https://developer.android.com/studio/run/index.html).
+
+## Testing
+Google provides possibilities for Beta-Releases. We should use them before we deploy the App directly to the App Store.
