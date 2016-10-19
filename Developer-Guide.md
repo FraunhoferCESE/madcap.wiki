@@ -1,5 +1,6 @@
 * [[Developer environment setup]]
 * [[Preparing Smartphones]]
+* [[Deployment to Google Play Store]]
 * [[Training-Tutorials]]
 * [[Probe Data]]
 * [[Libraries]]
