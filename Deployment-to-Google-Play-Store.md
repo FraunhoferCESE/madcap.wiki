@@ -6,6 +6,7 @@ Once a new version of Madcap is ready for deployment we need to perform a few st
 Android OS requires a certificate for each installed application which is owned by the developer.
 A guide is [here](https://developer.android.com/studio/publish/app-signing.html).
 
+
 ### EULA
 We need an End-user License Agreement a lawyer will help us with. With every new release we need to make sure that we have nothing left uncovered since new legal issues might come up during the development process.
 
@@ -35,3 +36,7 @@ We will build Madcap in Android Studio. A guide how to build an App can be found
 
 ## Testing
 Google provides possibilities for Beta-Releases. We should use them before we deploy the App directly to the App Store.
+
+##Publishing
+The publishing of the app happens through the [Google Play Developer Console](play.google.com/apps/publish). 
+You need to set up a publisher account (if you have not done yet) and pay a fee of $25.
