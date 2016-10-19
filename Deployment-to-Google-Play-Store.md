@@ -2,4 +2,6 @@ Once a new version of Madcap is ready for deployment we need to perform a few st
 ## Preparation
 ### Get Sign in Keys
 Android OS requires a certificate for each installed application which is owned by the developer.
-A guid is [here](https://developer.android.com/studio/publish/app-signing.html).
+A guide is [here](https://developer.android.com/studio/publish/app-signing.html).
+### EULA
+We need an End-user License Agreement a lawyer will help us with. With every new release we need to make sure that we have nothing left uncovered since new legal issues might come up during the development process.
