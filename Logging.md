@@ -14,4 +14,4 @@ Level 4 - Errors, Warnings Information and Debug
 
 Level 5 - All log messages
 
-ALWAYS use this for logging and never use the ` Log. `... in your code.
+**ALWAYS use this for logging and never use the ` Log. `... in your code.**
