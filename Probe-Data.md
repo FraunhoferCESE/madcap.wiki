@@ -12,7 +12,7 @@ Probe                | Values
 | --------------------- |-------------|
 AccelerometerProbe | Provides acceleration in x, y and z direction together with a timestamp 
 ActivityProbe | Provides user's physical activity: Walking, Driving, Holding, Still, Shaking, and In-Vehicle Holding
-AudioProbe| Provides determination of following modes: normal, ringing, in call, in communication.
+AudioProbe| Provides determination of following modes: normal, ringing (normal, vibrate, silent) , in call (microphone muted? not muted), in communication, headset (plugged / no headset), music (active / inactive).
 BluetoothProbe | Records the Bluetooth states: connected to device, disconnected, now connecting, now disconnecting.
 CallStateProbe | Provides information about phone calls: called, answer, dial, outgoing call.
 LocationProbe | Basic Locating with Longitude and Latitude.
