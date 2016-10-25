@@ -11,15 +11,8 @@
 Probe                | Values
 | --------------------- |-------------|
 AccelerometerProbe | Provides acceleration in x, y and z direction together with a timestamp |
-AccelerometerSensorProbe | Provides acceleration applied to the device, including both gravity and linear acceleration. Hardware sensor.
- | accuracy, timestamp, x, y, z
-AccountsProbe | Simply returns a list of user accounts on the device. Does not listen for any account-related events.
-ActivityProbe | A meta-probe for determine if the user is "high" "low" or "none" activity based on Accelerometer. thresholds seem arbitrary.  
- | activityLevel, timestamp AndroidInfoProbe | buildNumber, firmwareVersion, sdk, timestamp
-AlarmProbe | Sends a simple "alarm!" message on a timer. Does not seem to actually deal with sensor data or user activity at all. More of a utility for Funf.
-AndroidProbe | Provides information on the Android version/build running on the device.
-ApplicationsProbe | Listens for application added, replaced, or uninstalled events.
-AudioCaptureProbe | Probe records microphone to file for a specified period of time, then saves filename to Funf database.
+ActivityProbe | Provides user's ohysical activity: Walking, Driving, Holding, Still, Shaking, and In-Vehicle Holding
+AudioProbe| Provides determination of following modes: normal, ringing, in call, in communication
 AudioFeaturesProbe | Captures MFCCs. MFCCs are vocal language extractions that are commonly used in mobile devices to recognize voice commands.
   | diffSecs, l1Norm, l2Norm, linfNorm, mfccs, psdAcrossFrequencyBands, timestamp
 AudioMediaProbe | Gives a summary of the audio media files on the device, but not whether they are being played.
