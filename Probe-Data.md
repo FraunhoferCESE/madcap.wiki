@@ -10,56 +10,18 @@
 # db data structure
 Probe                | Values
 | --------------------- |-------------|
-AccelerometerProbe | Provides acceleration in x, y and z direction together with a timestamp |
-ActivityProbe | Provides user's ohysical activity: Walking, Driving, Holding, Still, Shaking, and In-Vehicle Holding
-AudioProbe| Provides determination of following modes: normal, ringing, in call, in communication
-AudioFeaturesProbe | Captures MFCCs. MFCCs are vocal language extractions that are commonly used in mobile devices to recognize voice commands.
-  | diffSecs, l1Norm, l2Norm, linfNorm, mfccs, psdAcrossFrequencyBands, timestamp
-AudioMediaProbe | Gives a summary of the audio media files on the device, but not whether they are being played.
- | display_name, id, size, album, album_id, artist_id, composer, date_added, date_modified, duration, is_alarm, is_notification, is_ringtone, mime_type, timestamp, title, track, year
-BatteryProbe | Listens for when the battery is changed -- that's all.
-BluetoothProbe | Seems only to record when a bluetooth device is connected.
- | appearance, class, device{mAdress, mRemoteBrsf, mValueNREC, mValueWBS}, name, RSSI (reaction time), timestamp
-BrowserBookmarksProbe | Provides information on the user's browser bookmarks. Does not listen for events.
-BrowserSearchesProbe | Similar to browser bookmarks -- only provides a summary of recent search items in the browser history.
- | id, date, search, timestamp
-CallLogProbe | A snapshot of call history. Does not respond to events. 
- | id, date, duration, name, number, numberlabel, numbertype, timestamp
-CellTowerProbe | When the probe is started, in provides information on the cell tower location. That seems to be it.
-ContactProbe | Provides a snapshot of contact information. Does not respond to events.
- | contactData{id,data1,data12,data2,data3, data_version, is_primary, is_super_primary, mimetype, raw_contact_id}{...repeating...}, contact_id, custom_ringtone, last_time_contacted, lookup, photo_id, times_contacted, timestamp
-ForegroundProbe | {baseActivity{mClass,mPackage},id,isHomeType,lastActiveTime,multiWindowStyle{mAppRequestOrientation,mIsNull,mIsolatedCenterPoint{x,y},
- | mMinBoundForLandscapeMode{bottom,left,right,top},mMinBoundForPortraitMode{bottom,left,right,top},mOptionFlags,mScale,mSpecificTaskId,mType,mZone},
- | numActivities,numRunning,taskAffinity,timestamp,topActivity{mClass,mPackage},userId,windowMode}
-GravitySensorProbe | Derived from the accelerometer by Android. Can be used to determine the orientation of the phone.
-GyroscopeSensorProbe | Hardware sensor. Measures the rate of rotation about the x, y, z axes.
-HardwareInfoProbe | Provides snapshot of hardware info of mobile device, including MAC addresses. Does not respond to events.
- | androidId, bluetoothMac, brand, model, timestamp, wifiMac
-ImageCaptureProbe | Apparently captures a picture from the front or back cameraand saves to file. Filename is saved as data. Does not appear to be completely implemented. No video.
-ImageMediaProbe | Provides snapshot of metadata for images on the device. Does not respond to events.
- | display_name, id, size, bucket_display_name, bucket_id, date_added, date_modified, datetaken, description, isprivate, latitude, longitude, mime_type, mini_thumb_magic, orientation, timestamp, title
-LightSensorProbe | Hardware sensor. Provides ambient lighting in lux (lumens / m^2)
- | accuracy, lux, timestamp
-LinearAccelerationSensorProbe | Derived from accelerometer. Acceleration on x,y,z axes minus gravity.
-LocationProbe | Base class for SimpleLocationProbe. Provides continuous updates.
-MagneticFieldProbe | Provides raw data on the geomagnetic field vectors. Not terrible useful.
- | accuracy, timestamp, x, y, z
-OrientationProbe | Orientation relative to magnetic north. Heavy processing and not so useful.
- | accuracy, azimuth, pitch, roll, timestamp
-ProcessStatisticProbe | CPU_LOAD"": {BootTime,ContextSwitch,CpuTotalTime,Processes,cpu:{freq,nice,system,total,user}},ERRORED_PROCESS_INFO,MEM_INFO:{Active(anon),Active(file),Active,Buffers,Cached,HighFree,HighTotal,Inactive(anon),Inactive(file),Inactive,LowFree,LowTotal,MemFree,MemTotal,Mlocked,SwapCached,SwapFree,SwapTotal,Unevictable},
-||NET_DEV{lo{RxBytes,RxPackets,TxBytes,TxPackets},rev_rmnet1{RxBytes,RxPackets,TxBytes,TxPackets},rev_rmnet5{RxBytes,RxPackets,TxBytes,TxPackets},rmnet1{RxBytes,RxPackets,TxBytes,TxPackets},rmnet6{RxBytes,RxPackets,TxBytes,TxPackets}},RUNNING_PROCESS_INFO[{flags,importance,importanceReasonCode,importanceReasonImportance,importanceReasonPid,lastTrimLevel,lru,pid,pkgList[com.example.mlang.funf_sensor],processName:com.example.mlang.funf_sensor,uid}... (other processes)
-RunningApplicationsProbe | duration, taskInfo{baseIntent{mAction{mCategories,mComponent, mPackage}, mFlags, mWindowMode}, id, persistentId, stackId}, timestamp
-ScreenProbe | screenOn, timestamp
-ServiceProbe | activeSince, clientCount, clientLabel, crashCount, flags, foreground, lastActivityTime, pid, process, restarting, service{mClass, mPackage}, started, timestamp, uid
-SimpleLocationProbe | mAccuracy, mAltitude, mBearing, mElapsedRealtimeNanos, mExtras{networkLocationType, nlpVersion, noGPSLocation{mAccuracy, mBearing, mElapsedRealtimeNanos,
-  |   mExtras{coarseLocation{mAccuracy, mAltitude, mBearing, mElapsedRealtimeNanos, mHasAccuracy, mHasAltitude, mHasBearing, mHasSpeed, mlsFromMockProvider, mLatitude,
-   | mLongitude, mProvider, mSpeed, mTime}, networkLocationType, nlpVersion, travelState}, mHasAccuracy, mHasAltitude, mHasBearing, mHasSpeed, mlsFromMockProvider,
-  |  mLatitude, mLongitude, mProvider, mSpeed, mTime}, travelState}, mHasAccuracy, mHasAltitude, mHasBearing, mHasSpeed, mlsFromMockProvider, mLatitude, mLongitude,
-  |  mProvider, mSpeed, mTime, timestamp
-SmsProbe | address, body, date, locked, person, protocol, read, reply_path_present, status, subject, thread_id, timestamp, type
-Telephony | callState, deviceId, deviceSoftwareVersion, hasIccCard, line1Number, networkCountryIso, networkOperator, networkOperatorName, networkType, simCountryIso, simOperator, simOperatorName, simSerialNumber, simState, subscriberId, timestamp, voicemailAlphaTag, voicemailNumber
-VideoMediaProbe | display_name, id, size, album, artist, bookmark, bucket_display_name, bucket_id, date_added, date_modified, datataken, duration, isprivate, latitude, longitue, mime_type, mini_thumb_magic, resolution, timestamp, title
-WifiProbe | BSSID, SSID, capabilities, distanceCm, distanceSdCm, frequency, level, timestamp, tsf, wifiSsid{octets{buf,count}}}
+AccelerometerProbe | Provides acceleration in x, y and z direction together with a timestamp 
+ActivityProbe | Provides user's physical activity: Walking, Driving, Holding, Still, Shaking, and In-Vehicle Holding
+AudioProbe| Provides determination of following modes: normal, ringing, in call, in communication.
+BluetoothProbe | Records the Bluetooth states: connected to device, disconnected, now connecting, now disconnecting.
+CallStateProbe | Provides information about phone calls: called, answer, dial, outgoing call.
+LocationProbe | Basic Locating with Longitude and Latitude.
+ForegroudProbe | Delivers which App is in foreground every 15 seconds.
+NetworkConnectionProbe | Tracks related network event: WiFi state changes, Cellular data network changes.
+PowerProbe | Tells the current battery level and if it's charging right now.
+RunningApplicationsProbe | Records all running applications.
+SMSProbe | Tracks SMS, MSS received, sent, outbox, sent, failed events.
+StateProbe | Records Smartphone state: Airplane Mode, Boot completed, Shutdown, User present, Dreaming, Headset plugged.
 
 # Mobile Security Applications
 
