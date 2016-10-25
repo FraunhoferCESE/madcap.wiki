@@ -7,7 +7,7 @@
 * App for intercepting intents: https://play.google.com/store/apps/details?id=uk.co.ashtonbrsc.android.intentintercept&hl=en
 
 
-# db data structure
+# Probe Structure
 Probe                | Values
 | --------------------- |-------------|
 AccelerometerProbe | Provides acceleration in x, y and z direction together with a timestamp 
