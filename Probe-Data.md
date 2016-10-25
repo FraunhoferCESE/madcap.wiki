@@ -9,7 +9,7 @@
 
 # db data structure
 Probe                | Values
-| --------------------- |:-------------:|
+| --------------------- |-------------|
 AccelerometerFeaturesProbe | Provides mean, std dev, and a Fast Fourier Transform of accelerometer data (intensity of accelereation in multiple dimensions). Essentially, summaries of accelerometer data over a period of time (default = 1s).
   |  diffFrameSecs, numFrameSamples, timestamp, x{absoluteCentralMoment, maxDeviation, mean, psdAcrossFrequencyBands, standardDeviation} y{absoluteCentralMoment, maxDeviation, mean, psdAcrossFrequencyBands, standardDeviation}, z{absoluteCentralMoment, maxDeviation, mean, psdAcrossFrequencyBands, standardDeviation}
 AccelerometerSensorProbe | Provides acceleration applied to the device, including both gravity and linear acceleration. Hardware sensor.
