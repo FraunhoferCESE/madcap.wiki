@@ -23,6 +23,7 @@ This should not be available in a app release.
 * Remove all Log methods from the app
 * set `android:debuggable` to false in the manifest file
 * Remove all Debug tracing calls that you added to your code, such as `startMethodTracing()` and `stopMethodTracing()` method calls.
+**An easy method for disabling all logs is by configuring our MadcapLogger. ONLY use that for development. (see related documentation)**
 
 ### Code Clean Up
 Before deploying to the Google Play Store make sure to remove everything unnecessary and do all the inspections to make the Code better.
