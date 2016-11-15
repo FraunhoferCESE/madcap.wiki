@@ -12,6 +12,7 @@
 * [Activity Recognition with Pathsense AwsomeActivity](Activity Recognition with Pathsense AwsomeActivity)
 * [[Sign in with Google Account]]
 * [[Bug report]]
+* [[Sensors Library]]
 
 # Definition of "done" 
 An issue can be moved to "done" status when:
