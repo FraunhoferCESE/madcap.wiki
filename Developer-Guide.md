@@ -6,13 +6,16 @@
 * [[Libraries]]
 
 # Detailed information on features
-* [[Logging]]
+
 * [[App Logic and Screen Flow]]
 * [[Madcap Services and Auto start]]
 * [Activity Recognition with Pathsense AwsomeActivity](Activity Recognition with Pathsense AwsomeActivity)
 * [[Sign in with Google Account]]
 * [[Bug report]]
 * [[Sensors Library]]
+
+# GUI
+* [[UI: Upload Status]]
 
 # Definition of "done" 
 An issue can be moved to "done" status when:
