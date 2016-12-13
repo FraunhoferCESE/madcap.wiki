@@ -14,6 +14,10 @@
 * [[Bug report]]
 * [[Sensors Library]]
 
+# Probes
+* [[PowerProbe]]
+
+
 # GUI
 * [[UI: Upload Status]]
 
