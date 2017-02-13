@@ -3,7 +3,7 @@
 ### Git and GitHub 
 1. Download and install [Git for Windows](https://git-scm.com/download/win). Select the option “Use Git from Git Bash only” on the second screen. Leave other settings to default.
 1. Create a GitHub account if you do not already have one. Send your username to Lucas.
-1. [Create an SSH key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) for Fraunhofer work. 
+1. [Create an SSH key and add it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) for Fraunhofer work. 
 1. Run the Git Bash program. It uses Linux bash syntax. It will open in your home folder (C:\users\<YOUR_ID). 
     1. Make a directory to hold your Git repositories – ‘mkdir git’
     1. ‘exit’ Git Bash
