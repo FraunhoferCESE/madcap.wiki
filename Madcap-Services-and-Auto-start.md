@@ -2,7 +2,7 @@ MADCAP wants to be kept always on, so we need to make sure that the app starts o
 
 Therefore we introduce the following structure.
 
-![ServicesStructure](https://github.com/FraunhoferCESE/madcap/blob/newAutostartService/uml/ServicesStructure.png)
+![ServicesStructure](https://github.com/FraunhoferCESE/madcap/blob/newAutostartService/uml/ServicesStrucutre2.png)
 
 See from left to right.
 
