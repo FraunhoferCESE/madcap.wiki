@@ -5,7 +5,7 @@ In every probe when it comes to an issue like no permissions granted for some re
 
 # Detailed Information to specific probes
 ## Activity
-### Activity Probe
+### ActivityProbe
 data:
 * `onBicycle`: `double` - the probability that the sensed activity is riding a bike.
 * `inVehicle`: `double` - the probability that the sensed activity is driving in a vehicle.
@@ -25,7 +25,7 @@ This probe is **pseudo event driven** what means that we are periodically checki
 This probe **has** an **initial probe** being created every time when the `DataCollectionService` starts.
 
 ## Audio
-### Headphone Probe
+### HeadphoneProbe
 data:
 * `plugState`: `String` - either PLUGGED or UNPLUGGED.
 
@@ -35,7 +35,7 @@ This probe is **event driven** what means that every time the state changes, a n
 
 This probe **has** an **initial probe** being created every time when the `DataCollectionService` starts.
 
-### Ringer Probe
+### RingerProbe
 data:
 * `mode`: `String` - either NORMAL, SILENT or VIBRATE.
 
@@ -45,12 +45,25 @@ This probe is **event driven** what means that every time the state changes, a n
 
 This probe **has** an **initial probe** being created every time when the `DataCollectionService` starts.
 
-### Volume Probe
+### VolumeProbe
 data:
 * `kind`: `String` - the volume property which has changed. Can be ALARM, DTMF, MUSIC, NOTIFICATION, RING, VOICEMAIL or SYSTEM.
 * `volume`: `int` - the new volume of the volume property
 
 Represents an event that the volume of a property changed
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+## Bluetooth
+### BluetoothConnectionProbe
+data:
+* `state`: `String` - the state of the handled connection.
+* `foreignAddress`: `String` - the address of the connected device if available.
+* `foreignName`: `String` - the name of the connected device if available.
+
+Represents an event regarding a bluetooth connection occured.
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
