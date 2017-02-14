@@ -18,7 +18,9 @@ data:
 
 _At the actual point tilting gets never sensed. That might be a bug in the Android Activity recognition library which has been reported. Also we see that the framework report `unknown` when our test users are actually tilting the phone._
 
-This probe is pseudo event driven what means that we are periodically checking if we a new activity is available and only create a new probe if yes.
+This probe is **pseudo event driven** what means that we are periodically checking if we a new activity is available and only create a new probe if yes.
+
+This probe **has** an **initial probe** being created every time when the `DataCollectionService` starts.
 
 ### Power
 Encoding for certain fields in the probe can be found here: https://developer.android.com/reference/android/os/BatteryManager.html
