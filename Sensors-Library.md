@@ -69,5 +69,56 @@ This probe is **event driven** what means that every time the state changes, a n
 
 This probe **has no initial probe**.
 
+### BluetoothDiscoveryProbe
+data:
+* `state`: `String` - the state of the bluetooth discovery.
+
+Represents an event regarding a bluetooth discovery like the device is discovering other bluetooth devices or stopped.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+### BluetoothRequestProbe
+data:
+* `kind`: `String` - the kind of bluetooth request.
+
+Represents an event that a third party app requested bluetooth capabilities from the bluetooth manager.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+### BluetoothScanModeProbe
+data:
+* `state`: `String` - the state of the bluetooth adapter regarding interfaces to other devices. Might be INVISIBLE, INVISIBLE BUT CONNECTABLE or VISIBLE.
+
+Represents an event that the bluetooth adapter changed its state regarding scannability.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+### BluetoothStateProbe
+data:
+* `state`: `String` - the state of the bluetooth adapter in general. Might be STATE_OFF, STATE_TURNING_ON, STATE_ON or STATE_TURNING_OFF.
+
+Represents an event that the bluetooth adapter changed its general state.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
+### BluetoothStaticAttributesProbe
+data:
+* `name`: `String` - the configured bluetooth name other devices get shown to identify the bluetooth device.
+* `address`: `String` - the bluetooth adapter's address.
+
+Represents an event that static attributes of the bluetooth manager have changed.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
 ### Power
 Encoding for certain fields in the probe can be found here: https://developer.android.com/reference/android/os/BatteryManager.html
