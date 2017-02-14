@@ -148,6 +148,83 @@ This probe is **event driven** what means that every time the state changes, a n
 
 This probe **has an initial probe**.
 
+## Network
+### CallStateProbe
+data:
+* `state`: `String` - the state of the call function. IDLE, RINING, OFFHOOK or UNKNOWN.
+
+Represents an event that the call state changed.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+### CellLocationProbe
+data:
+* `cellType`: `String` - the type of the cell tower. CDMA, GRSM etc.
+* `areaCode`: `String` - the area code of a CDMA tower.
+* `lat`: `double` - the latitude of an GRSM tower.
+* `lng`: `double` - the longitude of an GRSM tower.
+
+Represents an event for the current location of the connected cell tower. Gets created when that changes.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+### CellProbe
+data:
+* `state`: `String` - the state of the cell provider.
+
+Represents an event for and change the cell providers properties.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
+### MSMSProbe
+data:
+* `action`: `String` - the action type.
+* `extra`: `String` - the additional extra information.
+
+Represents an event related to SMS or MMS capabilities of the phone.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+### NetworkProbe
+data:
+* `state`: `String` - the state of the network connection
+* `info`: `String` - further information to the network connection if available.
+
+Represents an event related to the general networking capabilities of the device.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
+### NFCProbe
+data:
+* `state`: `String` - the state of the NFC adapter.
+
+Represents an event related to state changes of the NFC provider.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+### TelecomServiceProbe
+data:
+* `service`: `String` - the state of the service. IN_SERVICE, EMERGENCY_CALLS_ONLY etc.
+* `roaming`: `String` - the roaming status.
+
+Represents an event related to changes of the telecom provider.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
 
 ### Power
 Encoding for certain fields in the probe can be found here: https://developer.android.com/reference/android/os/BatteryManager.html
