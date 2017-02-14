@@ -18,7 +18,20 @@ data:
 
 _At the actual point tilting gets never sensed. That might be a bug in the Android Activity recognition library which has been reported. Also we see that the framework report `unknown` when our test users are actually tilting the phone._
 
+Represents user movement activity states.
+
 This probe is **pseudo event driven** what means that we are periodically checking if we a new activity is available and only create a new probe if yes.
+
+This probe **has** an **initial probe** being created every time when the `DataCollectionService` starts.
+
+## Audio
+### Headphone Probe
+data:
+* `plugState`: `String` - either PLUGGED or UNPLUGGED.
+
+Represents an event that a headphone was plugged or unplugged into the headphone jack.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
 This probe **has** an **initial probe** being created every time when the `DataCollectionService` starts.
 
