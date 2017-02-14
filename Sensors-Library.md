@@ -7,15 +7,16 @@ In every probe when it comes to an issue like no permissions granted for some re
 ## Activity
 ### Activity Probe
 data:
-* `onBicycle`: `double` - probability that the sensed activity is riding a bike.
-* `inVehicle`: `double` - probability that the sensed activity is driving in a vehicle.
-* `onFoot`: `double` - probability that the sensed activity on foot.
-* `running`: `double` - probability that the sensed activity is running.
+* `onBicycle`: `double` - the probability that the sensed activity is riding a bike.
+* `inVehicle`: `double` - the probability that the sensed activity is driving in a vehicle.
+* `onFoot`: `double` - the probability that the sensed activity on foot.
+* `running`: `double` - the probability that the sensed activity is running.
 * `still`: `double` - the probability that the sensed activity is standing still.
 * `tilting`: `double` - the probability that the sensed activity is tilting the phone around.
 * `walking`: `double` - the probability that the sensed activity is walking.
-* `inVehicle`: `double` - the probability that the sensed activity is no known activity.
-_At the actual point tilting gets never sensed. That might be a bug in the Android Activity recognition library which has been reported._
+* `unknown`: `double` - the probability that the sensed activity is no known activity.
+
+_At the actual point tilting gets never sensed. That might be a bug in the Android Activity recognition library which has been reported. Also we see that the framework report `unknown` when our test users are actually tilting the phone._
 
 ### Power
 Encoding for certain fields in the probe can be found here: https://developer.android.com/reference/android/os/BatteryManager.html
