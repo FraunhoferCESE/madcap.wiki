@@ -35,5 +35,26 @@ This probe is **event driven** what means that every time the state changes, a n
 
 This probe **has** an **initial probe** being created every time when the `DataCollectionService` starts.
 
+### Ringer Probe
+data:
+* `mode`: `String` - either NORMAL, SILENT or VIBRATE.
+
+Represents an event that the ringer mode has changed.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has** an **initial probe** being created every time when the `DataCollectionService` starts.
+
+### Volume Probe
+data:
+* `kind`: `String` - the volume property which has changed. Can be ALARM, DTMF, MUSIC, NOTIFICATION, RING, VOICEMAIL or SYSTEM.
+* `volume`: `int` - the new volume of the volume property
+
+Represents an event that the volume of a property changed
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
 ### Power
 Encoding for certain fields in the probe can be found here: https://developer.android.com/reference/android/os/BatteryManager.html
