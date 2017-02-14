@@ -13,3 +13,5 @@ They are started with
         mApi.requestActivityUpdates(PathsenseActivityUpdateBroadcastReceiver.class);
         mApi.requestDeviceHolding(PathsenseDeviceHoldingBroadcastReceiver.class);`
 in the `onEnable`-Method
+
+**In the actual version the activity recognition is done with the Google Awareness API and not with Pathesense anymore**
