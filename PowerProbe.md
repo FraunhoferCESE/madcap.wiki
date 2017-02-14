@@ -1,1 +1,0 @@
-Encoding for certain fields in the probe can be found here: https://developer.android.com/reference/android/os/BatteryManager.html
