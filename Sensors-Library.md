@@ -7,6 +7,7 @@ In every probe when it comes to an issue like no permissions granted for some re
 ## Activity
 ### ActivityProbe
 data:
+
 * `onBicycle`: `double` - the probability that the sensed activity is riding a bike.
 * `inVehicle`: `double` - the probability that the sensed activity is driving in a vehicle.
 * `onFoot`: `double` - the probability that the sensed activity on foot.
@@ -27,6 +28,7 @@ This probe **has** an **initial probe** being created every time when the `DataC
 ## Applications
 ### ForegroundBackgroundEventsProbe
 data:
+
 * `eventType`: `int` - the type of the event see [[ForegroundBackgroundActivity Probe]]
 * `packageName`: `String` - the name of the package.
 * `className`: `String` - the type of the class.
@@ -41,6 +43,7 @@ This probe **has no initial probe** being created every time when the `DataColle
 ## Audio
 ### HeadphoneProbe
 data:
+
 * `plugState`: `String` - either PLUGGED or UNPLUGGED.
 
 Represents an event that a headphone was plugged or unplugged into the headphone jack.
@@ -51,6 +54,7 @@ This probe **has** an **initial probe** being created every time when the `DataC
 
 ### RingerProbe
 data:
+
 * `mode`: `String` - either NORMAL, SILENT or VIBRATE.
 
 Represents an event that the ringer mode has changed.
@@ -61,6 +65,7 @@ This probe **has** an **initial probe** being created every time when the `DataC
 
 ### VolumeProbe
 data:
+
 * `kind`: `String` - the volume property which has changed. Can be ALARM, DTMF, MUSIC, NOTIFICATION, RING, VOICEMAIL or SYSTEM.
 * `volume`: `int` - the new volume of the volume property
 
@@ -73,6 +78,7 @@ This probe **has no initial probe**.
 ## Bluetooth
 ### BluetoothConnectionProbe
 data:
+
 * `state`: `String` - the state of the handled connection.
 * `foreignAddress`: `String` - the address of the connected device if available.
 * `foreignName`: `String` - the name of the connected device if available.
@@ -85,6 +91,7 @@ This probe **has no initial probe**.
 
 ### BluetoothDiscoveryProbe
 data:
+
 * `state`: `String` - the state of the bluetooth discovery.
 
 Represents an event regarding a bluetooth discovery like the device is discovering other bluetooth devices or stopped.
@@ -95,6 +102,7 @@ This probe **has no initial probe**.
 
 ### BluetoothRequestProbe
 data:
+
 * `kind`: `String` - the kind of bluetooth request.
 
 Represents an event that a third party app requested bluetooth capabilities from the bluetooth manager.
@@ -105,6 +113,7 @@ This probe **has no initial probe**.
 
 ### BluetoothScanModeProbe
 data:
+
 * `state`: `String` - the state of the bluetooth adapter regarding interfaces to other devices. Might be INVISIBLE, INVISIBLE BUT CONNECTABLE or VISIBLE.
 
 Represents an event that the bluetooth adapter changed its state regarding scannability.
@@ -115,6 +124,7 @@ This probe **has no initial probe**.
 
 ### BluetoothStateProbe
 data:
+
 * `state`: `String` - the state of the bluetooth adapter in general. Might be STATE_OFF, STATE_TURNING_ON, STATE_ON or STATE_TURNING_OFF.
 
 Represents an event that the bluetooth adapter changed its general state.
@@ -125,6 +135,7 @@ This probe **has an initial probe**.
 
 ### BluetoothStaticAttributesProbe
 data:
+
 * `name`: `String` - the configured bluetooth name other devices get shown to identify the bluetooth device.
 * `address`: `String` - the bluetooth adapter's address.
 
@@ -137,6 +148,7 @@ This probe **has an initial probe**.
 ## Location
 ### LocationProbe
 data:
+
 * `accuracy`: `double` - the accuracy in meters. Accuracy is 20 means that the real position is with a confidence level of 68% within a 20 m radius to the lat long of this probe.
 * `altitude`: `double` - the altitude.
 * `bearing`: `double` - the bearing clockwise towards the north.
@@ -154,6 +166,7 @@ This probe **has an initial probe**.
 
 ### LocationServiceProbe
 data:
+
 * `locationServiceStatus`: `String` - the status, showing if location services are enabled or disabled.
 
 Represents an event that location service status has changed.
@@ -165,6 +178,7 @@ This probe **has an initial probe**.
 ## Network
 ### CallStateProbe
 data:
+
 * `state`: `String` - the state of the call function. IDLE, RINING, OFFHOOK or UNKNOWN.
 
 Represents an event that the call state changed.
@@ -175,6 +189,7 @@ This probe **has no initial probe**.
 
 ### CellLocationProbe
 data:
+
 * `cellType`: `String` - the type of the cell tower. CDMA, GRSM etc.
 * `areaCode`: `String` - the area code of a CDMA tower.
 * `lat`: `double` - the latitude of an GRSM tower.
@@ -188,6 +203,7 @@ This probe **has no initial probe**.
 
 ### CellProbe
 data:
+
 * `state`: `String` - the state of the cell provider.
 
 Represents an event for and change the cell providers properties.
@@ -198,6 +214,7 @@ This probe **has an initial probe**.
 
 ### MSMSProbe
 data:
+
 * `action`: `String` - the action type.
 * `extra`: `String` - the additional extra information.
 
@@ -209,6 +226,7 @@ This probe **has no initial probe**.
 
 ### NetworkProbe
 data:
+
 * `state`: `String` - the state of the network connection
 * `info`: `String` - further information to the network connection if available.
 
@@ -220,6 +238,7 @@ This probe **has an initial probe**.
 
 ### NFCProbe
 data:
+
 * `state`: `String` - the state of the NFC adapter.
 
 Represents an event related to state changes of the NFC provider.
@@ -230,6 +249,7 @@ This probe **has no initial probe**.
 
 ### TelecomServiceProbe
 data:
+
 * `service`: `String` - the state of the service. IN_SERVICE, EMERGENCY_CALLS_ONLY etc.
 * `roaming`: `String` - the roaming status.
 
@@ -240,6 +260,8 @@ This probe is **event driven** what means that every time the state changes, a n
 This probe **has no initial probe**.
 
 ## WiFiProbe
+data:
+
 * `state`: `String` - the state of the WiFi adapter.
 * `ssid`: `String` - the ssid of the WiFi adpter's currently connected network.
 * `networkSecurity`: `String` - the security stateus (WPA, WPA2, none, etc.) of the WiFi adpter's currently connected network.
@@ -255,6 +277,7 @@ This probe **has an initial probe**.
 ## Power
 ### ChargingProbe
 data:
+
 * `charging`: `String` - the way the device is charging. Might be NONE, AC, USB or WIRELESS.
 
 Represents an event related to changes to the charging state.
@@ -265,6 +288,7 @@ This probe **has no initial probe**.
 
 ### PowerProbe
 data:
+
 * `remainingPower`: `double` - the remaining power in %.
 * `voltage`: `double` - the voltage in mV.
 * `temperature`: `double` - the temperature in celsisus.
@@ -281,6 +305,7 @@ Encoding for certain fields in the probe can be found here: https://developer.an
 ## System
 ### AirplaneModeProbe
 data:
+
 * `state`: `String` - the state of the airplane mode. ON or OFF.
 
 Represents an event related to changes to the airplane mode
@@ -291,6 +316,7 @@ This probe **has an initial probe**.
 
 ### DockStateProbe
 data:
+
 * `state`: `String` - the state of the airplane mode. ON or OFF.
 
 Represents an event related to changes to the airplane mode
@@ -301,6 +327,7 @@ This probe **has an initial probe**.
 
 ### DreamingModeProbe
 data:
+
 * `state`: `String` - the state of the dreaming mode. ON or OFF.
 
 Represents an event related to changes to the dreaming mode. _Dreaming mode is when the screens brightness decreases due to user inactivity._
@@ -311,6 +338,7 @@ This probe **has an initial probe**.
 
 ### InputMethodProbe
 data:
+
 * `method`: `String` - the main input method. Might be the keyboard layout of the virtual keyboard or the name for an additional physical keyboard.
 
 Represents an event related to changes to the main input method.
@@ -321,6 +349,7 @@ This probe **has an initial probe**.
 
 ### ScreenOffTimeoutProbe
 data:
+
 * `timeout`: `int` - the time in ms after that the screens goes automatically off.
 
 Represents an event related to changes to the Screen of time preference
@@ -331,6 +360,7 @@ This probe **has no initial probe**.
 
 ### ScreenProbe
 data:
+
 * `state`: `String` - the state of the screen. Either ON or OFF.
 
 Represents an event related to changes Screen or locking of the screen.
@@ -341,6 +371,7 @@ This probe **has no initial probe**.
 
 ### SystemInfoProbe
 data:
+
 * `manufacturer`: `String` - the manufacturer of the phone. E.g. SAMSUNG.
 * `model`: `String` - the model of the phone. E.g. Galaxy S7.
 * `apiLevel`: `double` - the API level of the used Android OS version.
@@ -354,6 +385,7 @@ This probe **has an initial probe**.
 
 ### TimeChangedProbe
 data:
+
 * `change`: `String` - system time.
 
 Records, when the user adjusts his system time or the system, adjusts it itself.
@@ -364,6 +396,7 @@ This probe **has no initial probe**.
 
 ### TimeZoneProbe
 data:
+
 * `timezone`: `String` - system time zone.
 
 Records, when the user adjusts his system time zone or the system adjusts it itself.
@@ -374,6 +407,7 @@ This probe **has no initial probe**.
 
 ### UserPresenceProbe
 data:
+
 * `presence`: `String` - the user presence.
 
 Records, when the user unlocks his phone and is then present.
@@ -385,6 +419,7 @@ This probe **has no initial probe**.
 ## Util
 ### DataCollectionProbe
 data:
+
 * `state`: `String` - the state of MADCAP's data collection. Might be ON or OFF.
 
 Represents in the DataCollectionService running status.
@@ -408,6 +443,7 @@ This is a **manual probe**.
 
 ### ReverseHeartBeatProbe
 data:
+
 * `kind`: `String` - can be DEATHSTART or DEATHEND.
 
 Represents a reverse heartbeat which lets us determine if the DataCollectionService has not been running due to any reason. The interval when it was not running is between the DEATHSTART and the DEATHEND.
