@@ -120,5 +120,34 @@ This probe is **event driven** what means that every time the state changes, a n
 
 This probe **has an initial probe**.
 
+## Location
+### LocationProbe
+data:
+* `accuracy`: `double` - the accuracy in meters. Accuracy is 20 means that the real position is with a confidence level of 68% within a 20 m radius to the lat long of this probe.
+* `altitude`: `double` - the altitude.
+* `bearing`: `double` - the bearing clockwise towards the north.
+* `speed`: `double` - the movement speed in km/h.
+* `extras`: `bundle` - extra information. We need this occasianally to extract for example the number of satellites or the determination of which kind of network.
+* `latitude`: `double` - the latitude.
+* `longitude`: `double` - the longitude.
+* `origin`: `String` - the origin provider of the location probe.
+
+Represents an event that the location of the user changed significantly.
+
+This probe is **event driven** what means that a new probe gets created every time when a significant change is detected.
+
+This probe **has an initial probe**.
+
+### LocationServiceProbe
+data:
+* `locationServiceStatus`: `String` - the status, showing if location services are enabled or disabled.
+
+Represents an event that location service status has changed.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
+
 ### Power
 Encoding for certain fields in the probe can be found here: https://developer.android.com/reference/android/os/BatteryManager.html
