@@ -2,7 +2,6 @@
 * [[Preparing Smartphones]]
 * [[Deployment to Google Play Store]]
 * [[Training-Tutorials]]
-* [[Probe Data]]
 * [[Libraries]]
 
 # Detailed information on features
@@ -11,7 +10,7 @@
 * [[Madcap Services and Auto start]]
 * [[Sign in with Google Account]]
 * [[Bug report]]
-* [[Sensors Library]]
+* [[Sensors Library]] contains information on any collected probe.
 
 
 # GUI
