@@ -225,6 +225,62 @@ This probe is **event driven** what means that every time the state changes, a n
 
 This probe **has no initial probe**.
 
+## WiFiProbe
+* `state`: `String` - the state of the WiFi adapter.
+* `ssid`: `String` - the ssid of the WiFi adpter's currently connected network.
+* `networkSecurity`: `String` - the security stateus (WPA, WPA2, none, etc.) of the WiFi adpter's currently connected network.
+* `ip`: `String` - the ip address of the WiFi adapter's currently connected network.
+* `networkState`: `String` - the state of the WiFi adpter's currently connected network.
 
-### Power
+Represents an change related to the WiFi capabilities of the device.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
+## Power
+### ChargingProbe
+data:
+* `charging`: `String` - the way the device is charging. Might be NONE, AC, USB or WIRELESS.
+
+Represents an event related to changes to the charging state.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+### PowerProbe
+data:
+* `remainingPower`: `double` - the remaining power in %.
+* `voltage`: `double` - the voltage in mV.
+* `temperature`: `double` - the temperature in celsisus.
+* `health`: `double` - the health like encoded in https://developer.android.com/reference/android/os/BatteryManager.html.
+
+Represents an event related to changes to the charging state.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
 Encoding for certain fields in the probe can be found here: https://developer.android.com/reference/android/os/BatteryManager.html
+
+## System
+### AirplaneModeProbe
+data:
+* `state`: `String` - the state of the airplane mode. ON or OFF.
+
+Represents an event related to changes to the airplane mode
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
+### DockStateProbe
+data:
+* `state`: `String` - the state of the airplane mode. ON or OFF.
+
+Represents an event related to changes to the airplane mode
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
