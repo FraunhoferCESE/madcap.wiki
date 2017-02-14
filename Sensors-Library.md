@@ -24,6 +24,20 @@ This probe is **pseudo event driven** what means that we are periodically checki
 
 This probe **has** an **initial probe** being created every time when the `DataCollectionService` starts.
 
+## Applications
+### ForegroundBackgroundEventsProbe
+data:
+* `eventType`: `int` - the type of the event see [[ForegroundBackgroundActivity Probe]]
+* `packageName`: `String` - the name of the package.
+* `className`: `String` - the type of the class.
+* `accuracy`: `double` - the accuracy
+
+Represents the change of an app coming to the foreground or background.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe** being created every time when the `DataCollectionService` starts.
+
 ## Audio
 ### HeadphoneProbe
 data:
@@ -282,5 +296,58 @@ data:
 Represents an event related to changes to the airplane mode
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
+### DreamingModeProbe
+data:
+* `state`: `String` - the state of the dreaming mode. ON or OFF.
+
+Represents an event related to changes to the dreaming mode. _Dreaming mode is when the screens brightness decreases due to user inactivity._
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
+### InputMethodProbe
+data:
+* `method`: `String` - the main input method. Might be the keyboard layout of the virtual keyboard or the name for an additional physical keyboard.
+
+Represents an event related to changes to the main input method.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
+### ScreenOffTimeoutProbe
+data:
+* `timeout`: `int` - the time in ms after that the screens goes automatically off.
+
+Represents an event related to changes to the Screen of time preference
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+### ScreenProbe
+data:
+* `state`: `String` - the state of the screen. Either ON or OFF.
+
+Represents an event related to changes Screen or locking of the screen.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+### SystemInfoProbe
+data:
+* `manufacturer`: `String` - the manufacturer of the phone. E.g. SAMSUNG.
+* `model`: `String` - the model of the phone. E.g. Galaxy S7.
+* `apiLevel`: `double` - the API level of the used Android OS version.
+* `madcapVersion`: `String` - the used version of the MADCAP app.
+
+Records static system information.
+
+This probe is **only created when the DataCollection starts**.
 
 This probe **has an initial probe**.
