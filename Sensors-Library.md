@@ -351,3 +351,69 @@ Records static system information.
 This probe is **only created when the DataCollection starts**.
 
 This probe **has an initial probe**.
+
+### TimeChangedProbe
+data:
+* `change`: `String` - system time.
+
+Records, when the user adjusts his system time or the system, adjusts it itself.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+### TimeZoneProbe
+data:
+* `timezone`: `String` - system time zone.
+
+Records, when the user adjusts his system time zone or the system adjusts it itself.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+### UserPresenceProbe
+data:
+* `presence`: `String` - the user presence.
+
+Records, when the user unlocks his phone and is then present.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has no initial probe**.
+
+## Util
+### DataCollectionProbe
+data:
+* `state`: `String` - the state of MADCAP's data collection. Might be ON or OFF.
+
+Represents in the DataCollectionService running status.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
+This is a **manual probe**.
+
+### LogoutProbe
+data:
+
+Getting created when the user logs out.
+
+This probe is **event driven** what means that every time the event occurs, a new probe gets created.
+
+This probe **has no initial probe**.
+
+This is a **manual probe**.
+
+### ReverseHeartBeatProbe
+data:
+* `kind`: `String` - can be DEATHSTART or DEATHEND.
+
+Represents a reverse heartbeat which lets us determine if the DataCollectionService has not been running due to any reason. The interval when it was not running is between the DEATHSTART and the DEATHEND.
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
+This probe **has an initial probe**.
+
+This is a **manual probe**.
