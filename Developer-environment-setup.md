@@ -23,14 +23,20 @@ cd Git
 1. In SDK Manager, make sure the following are installed:
   * Tools/Android SDK Tools (latest version)
   * Tools/Android SDK Platform-tools (latest version)
-  * Tools/Android SDK Build-tools 23.0.3
+  * Tools/Android SDK Build-tools 25.0.2, 24.0.2, 23.0.1, 22.0.1, 21.1.2
+  * Android 7.1.1 (API 25)/SDK Platform
+  * Android 7.0 (API 24)/SDK Platform
   * Android 6.0 (API 23)/Documentation for Android SDK
   * Android 6.0 (API 23)/SDK Platform
   * Android 6.0 (API 23)/Google APIs Intel x86 Atom System Image
   * Android 6.0 (API 23)/Google APIs
   * Android 6.0 (API 23)/Sources for Android SDK
+  * Android 5.1.1 (API 22)/SDK Platform
+  * Android 5.0.1 (API 21)/SDK Platform
+  * Android 4.4.2 (API 19)/SDK Platform
   * Extras/Android Support Repository
   * Extras/Android Support Library
+  * Extras/Google Play Services
   * Extras/Google Repository
   * Extras/Google USB Driver
   * Extras/Intel x86 Emulator Accelerator (HAXM installer)
