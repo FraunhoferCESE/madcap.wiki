@@ -60,5 +60,6 @@ cd Git
 1. Switch to the Project View by clicking the dropdown above the file tree in Android Studio
 1. Make a new class called `Constants.java`. Replace its contetns with the following [code](https://git.fc-md.umd.edu/mobile-device-security/madcap/wikis/Constants).
 1. Edit the debug.properties file. Replace the contents of the file with [this code](https://git.fc-md.umd.edu/mobile-device-security/madcap/wikis/debug-properties). 
+1. Go to build > generated apk and go generate a keystore (debug).
 1. Click the Run button in Android Studio (green arrow). In the popup, select Create New Emulator. Select a phone (e.g., Nexus 5x). On the next page, select an API Level (e.g., Lollipop, 22). It may take some time to download and start the emulator.
 1. Once the emulator has started, you should see a window with a phone in it. Android Studio will then build MADCAP and install it on the emulator. MADCAP should open automatically and start collecting data.
