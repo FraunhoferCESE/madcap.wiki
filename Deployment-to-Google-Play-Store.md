@@ -8,12 +8,14 @@ A guide is [here](https://developer.android.com/studio/publish/app-signing.html)
 
 
 ### EULA
-We need an End-user License Agreement a lawyer will help us with. With every new release we need to make sure that we have nothing left uncovered since new legal issues might come up during the development process.
+We need an End-user License Agreement a lawyer will help us with. With every new release, we need to make sure that we have nothing left uncovered since new legal issues might come up during the development process.
 
 ### App Icon
 We have a fancy Madcap icon. However devices are getting always higher resolution these days so we have to look if there is a new optimization to a new resolution available.
 
 ## Configuration for Release
+### Configure for Production Backend
+Go to the `EndpointApiBuilder` and change the string endpointUrl to https://madcap-142815.appspot.com/_ah/api/ . This is the URL for the Production App Engine instance.
 
 ### Package name
 The package name of Madcap is org.fraunhofer.cese.madcap. This is unique to identify our app. Note that every change to this will cause trouble making Android OS recognizing the app as a different app. Be aware of this.
