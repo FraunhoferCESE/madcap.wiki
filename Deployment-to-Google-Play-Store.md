@@ -17,6 +17,9 @@ We have a fancy Madcap icon. However devices are getting always higher resolutio
 ### Configure for Production Backend
 Go to the `EndpointApiBuilder` and change the string endpointUrl to https://madcap-142815.appspot.com/_ah/api/ . This is the URL for the Production App Engine instance.
 
+### Deploy Endpoint to the production app Engine
+Since we are working on a dev version of MADCAP we need to deploy the version to the production instance of the App Engine. Therefore in Android Studio go to go to Buil > Deploy module to App Engine and select `madcap-142815` in section "deploy to". Now the App Engine module gets deployed to the production version.
+
 ### Package name
 The package name of Madcap is org.fraunhofer.cese.madcap. This is unique to identify our app. Note that every change to this will cause trouble making Android OS recognizing the app as a different app. Be aware of this.
 
