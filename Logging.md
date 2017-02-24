@@ -14,4 +14,5 @@ Level 4 - Errors, Warnings Information and Debug
 
 Level 5 - All log messages
 
-**ALWAYS use this for logging and never use the ` Log. `... in your code.**
+**ALWAYS use this for logging in the APP module and never use the ` Log. `... in your code.**
+In the Sensors library it is okay to use ` Log.d `...
