@@ -17,8 +17,6 @@ Update the EULA if terms have changed.
 We have a MADCAP icon. However devices are always getting higher resolutions, so we have to look if there is a new optimization to a new resolution available.
 
 ## Configuration for Release
-### Configure for Production Backend
-Go to the `EndpointApiBuilder` and change the string endpointUrl to https://madcap-142815.appspot.com/_ah/api/ . This is the URL for the Production App Engine instance.
 
 ### Deploy Endpoint to the production app Engine
 In Android Studio go to go to Build > Deploy module to App Engine and select `madcap-142815` in section "deploy to". Now the App Engine module gets deployed to the production version.
