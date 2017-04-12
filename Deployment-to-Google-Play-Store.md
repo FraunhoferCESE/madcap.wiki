@@ -43,5 +43,5 @@ We will build MADCAP in Android Studio. A guide how to build an App can be found
 Google provides possibilities for Beta-Releases. We should use them before we deploy the App directly to the App Store.
 
 ## Publishing
-The publishing of the app happens through the [Google Play Developer Console](play.google.com/apps/publish). 
+The publishing of the app happens through the [Google Play Developer Console](https://play.google.com/apps/publish). 
 You need to set up a publisher account (if you have not done yet) and pay a fee of $25.
