@@ -428,8 +428,6 @@ This probe is **event driven** what means that every time the state changes, a n
 
 This probe **has an initial probe**.
 
-This is a **manual probe**.
-
 ### LogoutProbe
 data:
 
@@ -438,8 +436,6 @@ Getting created when the user logs out.
 This probe is **event driven** what means that every time the event occurs, a new probe gets created.
 
 This probe **has no initial probe**.
-
-This is a **manual probe**.
 
 ### ReverseHeartBeatProbe
 data:
@@ -451,5 +447,3 @@ Represents a reverse heartbeat which lets us determine if the DataCollectionServ
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
 This probe **has an initial probe**.
-
-This is a **manual probe**.
