@@ -1,3 +1,9 @@
+# Testing MADCAP on test phones
+
+The MADCAP app can be deployed and debugged on any Android device. For Fraunhfoer developers, test account information is located here: https://git.fc-md.umd.edu/mobile-device-security/madcap-collateral/wikis/google-test-accounts
+
+# Preparing new phones
+
 All newly-acquired devices must undergo the following steps to promote security:
 
 1. Perform a factory reset before connecting to any computer or network.
