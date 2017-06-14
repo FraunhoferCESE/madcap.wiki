@@ -2,13 +2,9 @@
 * [[Preparing Smartphones]]
 * [[Deployment of Appengine Endpoints]]
 * [[Deployment to Google Play Store]]
-* [[Libraries]]
 
-# Detailed information on features
+# Sensor data collected
 
-* [[App Logic and Screen Flow]]
-* [[Madcap Services and Auto start]]
-* [[Sign in with Google Account]]
 * [[Sensors Library]] contains information on any collected probe.
 
 
