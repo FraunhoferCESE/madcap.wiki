@@ -11,7 +11,7 @@
 
 
 # Design
-
+* [[Architecture diagram]]
 * [[App Logic and Screen Flow]]
 * [[Madcap Services and Auto start]]
 * [[Colors and Branding]]
