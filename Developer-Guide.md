@@ -16,6 +16,7 @@
 * [[Madcap Services and Auto start]]
 * [[Colors and Branding]]
 * [[Bug reporting and Firebase]]
+* [[Key Libraries]]
 
 # Resources
 
