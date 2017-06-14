@@ -14,7 +14,7 @@
 
 
 # GUI
-* [[Design]]
+* [[Colors and Branding]]
 
 # Definition of "done" 
 An issue can be moved to "done" status when:
