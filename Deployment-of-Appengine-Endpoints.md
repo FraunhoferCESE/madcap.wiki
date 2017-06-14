@@ -2,5 +2,8 @@ In the Android Studio project there is a module called `backend` which we use to
 
 1. Select the appropriate Build Variant -- `debug` for development and test, `release` when deploying to users
 1. Select `Build -> Deploy Module to App Engine`
+   1. Note that you probably will always use "Version 1" on the app engine. Changing the version number should only be done if there are significant changes to API itself. See https://cloud.google.com/appengine/docs/admin-api/deploying-apps for more information.
+
+More information may be found here: https://cloud.google.com/tools/android-studio/app_engine/run_test_deploy
 
 
