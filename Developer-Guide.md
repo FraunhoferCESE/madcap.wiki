@@ -9,7 +9,7 @@
 * [[App Logic and Screen Flow]]
 * [[Madcap Services and Auto start]]
 * [[Sign in with Google Account]]
-* [[Bug report]]
+* [[Bug reporting and Firebase]]
 * [[Sensors Library]] contains information on any collected probe.
 
 
