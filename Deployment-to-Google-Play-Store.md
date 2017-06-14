@@ -23,10 +23,9 @@ In Android Studio go to go to Build > Deploy module to App Engine and select `ma
 
 
 ### Logging and Debugging
-This should not be available in a app release.
-* Remove all Log methods from the app
-* Remove all Debug tracing calls that you added to your code, such as `startMethodTracing()` and `stopMethodTracing()` method calls.
-**An easy method for disabling all logs is by configuring our MadcapLogger. ONLY use that for development. (see related documentation)**
+Always use the `Timber` library to perform logging in MADCAP -- never `System.out`, `System.err`, or the built-in Android logger. Examples of using Timber may be found in the code base.
+
+By default, a release build will ignore Timber log statements at the `VERBOSE`, `DEBUG`, and `INFO` levels. Timber log statements at the `WARN` and `ERROR` levels are reported via Firebase crash reporting.
 
 ### Code Clean Up
 Before deploying to the Google Play Store make sure to remove everything unnecessary and do all the inspections to make the Code better.
@@ -39,9 +38,5 @@ Before deploying to the Google Play Store make sure to remove everything unneces
 Change the Build Variant to `release` for the `app` module. 
 We will build MADCAP in Android Studio. A guide how to build an App can be found [here](https://developer.android.com/studio/run/index.html).
 
-## Testing
-Google provides possibilities for Beta-Releases. We should use them before we deploy the App directly to the App Store.
-
 ## Publishing
 The publishing of the app happens through the [Google Play Developer Console](https://play.google.com/apps/publish). 
-You need to set up a publisher account (if you have not done yet) and pay a fee of $25.
