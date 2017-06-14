@@ -58,7 +58,7 @@ cd Git
 
 ### Configuring project properties and building for the first time
 1. Switch to the Project View by clicking the dropdown above the file tree in Android Studio
-1. Follow the instructions [here](https://git.fc-md.umd.edu/mobile-device-security/madcap/wikis/android-confidential) the correctly configure the private (i.e., not on GitHub) files that MADCAP needs to build. 
+1. Follow the instructions [here](https://git.fc-md.umd.edu/mobile-device-security/madcap-collateral/wikis/android-confidential) the correctly configure the private (i.e., not on GitHub) files that MADCAP needs to build. 
 1. Click the Run button in Android Studio (green arrow). In the popup, you may either:
     1. Select a connected phone, like one of our NExus 5x test phones
     1. select Create New Emulator. Select a phone (e.g., Nexus 5x). On the next page, select an API Level (e.g., Lollipop, 22). It may take some time to download and start the emulator.
