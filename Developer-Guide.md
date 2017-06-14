@@ -1,7 +1,9 @@
+# Editing, Building, and Deploying
+
 * [[Developer environment setup]]
-* [[Preparing Smartphones]]
 * [[Deployment of Appengine Endpoints]]
 * [[Deployment to Google Play Store]]
+* [[Preparing Smartphones]]
 
 # Sensor data collected
 
