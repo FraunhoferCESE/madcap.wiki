@@ -1,7 +1,7 @@
 * [[Developer environment setup]]
 * [[Preparing Smartphones]]
 * [[Deployment to Google Play Store]]
-* [[Training-Tutorials]]
+
 * [[Libraries]]
 
 # Detailed information on features
@@ -9,12 +9,18 @@
 * [[App Logic and Screen Flow]]
 * [[Madcap Services and Auto start]]
 * [[Sign in with Google Account]]
-* [[Bug reporting and Firebase]]
+
 * [[Sensors Library]] contains information on any collected probe.
 
 
-# GUI
+# Design
+* [[App Logic and Screen Flow]]
+* [[Madcap Services and Auto start]]
 * [[Colors and Branding]]
+* [[Bug reporting and Firebase]]
+
+# Resources
+* [[Training-Tutorials]]
 
 # Definition of "done" 
 An issue can be moved to "done" status when:
