@@ -1,7 +1,6 @@
 * [[Developer environment setup]]
 * [[Preparing Smartphones]]
 * [[Deployment to Google Play Store]]
-
 * [[Libraries]]
 
 # Detailed information on features
@@ -9,17 +8,18 @@
 * [[App Logic and Screen Flow]]
 * [[Madcap Services and Auto start]]
 * [[Sign in with Google Account]]
-
 * [[Sensors Library]] contains information on any collected probe.
 
 
 # Design
+
 * [[App Logic and Screen Flow]]
 * [[Madcap Services and Auto start]]
 * [[Colors and Branding]]
 * [[Bug reporting and Firebase]]
 
 # Resources
+
 * [[Training-Tutorials]]
 
 # Definition of "done" 
