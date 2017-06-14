@@ -1,5 +1,6 @@
 * [[Developer environment setup]]
 * [[Preparing Smartphones]]
+* [[Deployment of Appengine Endpoints]]
 * [[Deployment to Google Play Store]]
 * [[Libraries]]
 
