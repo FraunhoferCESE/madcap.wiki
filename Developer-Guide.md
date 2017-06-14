@@ -14,7 +14,6 @@
 
 
 # GUI
-* [[UI: Upload Status]]
 * [[Design]]
 
 # Definition of "done" 
