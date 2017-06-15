@@ -52,7 +52,7 @@ cd Git
 ### Checking out the MADCAP project
 1. Start Android Studio -> "Check out project from Version Control" -> "GitHub" -> Select the MADCAP project
 1. Follow the prompts to open the project. Android Studio may take some time to compile and build the project the first time.
-1. When you get an error saying, that debug.properties does not exist, go in the Windows browser to the MADCAP repository and rename `debug.properties.example` to `dubug.properties`
+1. When you get an error saying, that debug.properties does not exist, go in the Windows browser to the MADCAP repository and create two copies `debug.properties.sample` and rename them to `debug.properties` and `release.properties`.
 1. Android Studio may issue a warning about MADCAP not being under VCS. Click the "Add Root" button.
 1. "Open an existing Android Studio project". Navigate to the cloned git repo on your computer and select.
 
