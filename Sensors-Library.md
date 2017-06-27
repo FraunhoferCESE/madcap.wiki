@@ -17,6 +17,9 @@ data:
 * `walking`: `double` - the probability that the sensed activity is walking.
 * `unknown`: `double` - the probability that the sensed activity is no known activity.
 
+** onFoot includes walking and running
+** Async request sent every 5 sec
+
 _At the actual point tilting gets never sensed. That might be a bug in the Android Activity recognition library which has been reported. Also we see that the framework report `unknown` when our test users are actually tilting the phone._
 
 Represents user movement activity states.
