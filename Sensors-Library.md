@@ -10,15 +10,13 @@ data:
 
 * `onBicycle`: `double` - the probability that the sensed activity is riding a bike.
 * `inVehicle`: `double` - the probability that the sensed activity is driving in a vehicle.
-* `onFoot`: `double` - the probability that the sensed activity on foot.
+* `onFoot`: `double` - the probability that the sensed activity on foot. (Includes walking and running)
 * `running`: `double` - the probability that the sensed activity is running.
 * `still`: `double` - the probability that the sensed activity is standing still.
 * `tilting`: `double` - the probability that the sensed activity is tilting the phone around.
 * `walking`: `double` - the probability that the sensed activity is walking.
 * `unknown`: `double` - the probability that the sensed activity is no known activity.
 
-* *onFoot includes walking and running
-* *Async request sent every 5 sec
 
 _At the actual point tilting gets never sensed. That might be a bug in the Android Activity recognition library which has been reported. Also we see that the framework report `unknown` when our test users are actually tilting the phone._
 
