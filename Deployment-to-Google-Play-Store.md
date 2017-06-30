@@ -37,6 +37,10 @@ Before deploying to the Google Play Store make sure to remove everything unneces
 Change the Build Variant to `release` for the `app` module. 
 We will build MADCAP in Android Studio. A guide how to build an App can be found [here](https://developer.android.com/studio/run/index.html).
 
+## Change version name and build number
+* Manually increment the build number in `app\version.properties`
+* Manually change the `versionName` in `app\build.gradle`
+
 ## Publishing
 The publishing of the app happens through the [Google Play Developer Console](https://play.google.com/apps/publish). 
 
