@@ -68,5 +68,5 @@ cd Git
 1. Click the Run button in Android Studio (green arrow). In the popup, you may either:
     1. Select a connected phone, like one of our NExus 5x test phones
     1. select Create New Emulator. Select a phone (e.g., Nexus 5x). On the next page, select an API Level (e.g., Lollipop, 22). It may take some time to download and start the emulator.
-1. If the error "Error:(338, 5) error: method does not override or implement a method from a supertype" comes up, go to the file "madcap\app\build.gradle" and look for the line "compile 'com.google.api-client:google-api-client-android:1.23.0'" and make sure that version numbers are 1.23.0 if they are 1.22.0 make sure to fix it and try to run the program again.
+1. If the error "Error:(338, 5) error: method does not override or implement a method from a supertype" comes up, go to the file "madcap\app\build.gradle" and look for the line "compile 'com.google.api-client:google-api-client-android:**1.23.0**'" and make sure that the version number is **1.23.0** if it is 1.22.0 make sure to fix it and try to run the program again.
 1. Android Studio build MADCAP and install it on the device or emulator. MADCAP should open automatically and start collecting data.
