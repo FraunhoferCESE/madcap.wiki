@@ -58,7 +58,7 @@ cd Git
 
 ### Configuring project properties and building for the first time
 1. Switch to the Project View by clicking the dropdown above the file tree in Android Studio
-1. Follow the instructions [here](https://git.fc-md.umd.edu/mobile-device-security/madcap-collateral/wikis/android-confidential) the correctly configure the private (i.e., not on GitHub) files that MADCAP needs to build. If the link does not work, contact a supervisor and ask him for the following files, then add them to the specified location. Remember that these files are private for a reason and should not be added to github.
+1. Follow the instructions [here](https://git.fc-md.umd.edu/mobile-device-security/madcap-collateral/wikis/android-confidential) the correctly configure the private (i.e., not on GitHub) files that MADCAP needs to build. If the link does not work, contact a supervisor and ask him for the following files, then add them to the specified location. Remember that these files are private for a reason and should not be added to github. Before adding those files to the project, check if they are already there.
     1. debug.properties - placed in the madcap root directory
     1. release.properties - placed in the madcap root directory (release and debug.properties have the same exactly the same keys in them)
     1. madcap-debug.jks - must be placed in the directory specified by the keyStore key in the debug.properties and release.properties files, relative to the root.
