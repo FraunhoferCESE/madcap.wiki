@@ -58,7 +58,12 @@ cd Git
 
 ### Configuring project properties and building for the first time
 1. Switch to the Project View by clicking the dropdown above the file tree in Android Studio
-1. Follow the instructions [here](https://git.fc-md.umd.edu/mobile-device-security/madcap-collateral/wikis/android-confidential) the correctly configure the private (i.e., not on GitHub) files that MADCAP needs to build. 
+1. Follow the instructions [here](https://git.fc-md.umd.edu/mobile-device-security/madcap-collateral/wikis/android-confidential) the correctly configure the private (i.e., not on GitHub) files that MADCAP needs to build. If the link does not work, contact a supervisor and ask him for the following files, then add them to the specified location. Remember that these files are private for a reason and should not be added to github.
+    1. debug.properties - placed in the madcap root directory
+    1. madcap-debug.jks - must be placed in the directory specified by the keyStore key in the debug.properties and release.properties files, relative to the root.
+    1. Constants.java - placed in madcap\backend\src\main\java\org\fraunhofer\cese\madcap\backend
+    1. google-services.json - placed in madcap\app
+    1. privatevalues.xml - placed in madcap\app\src\main\res\values
 1. Click the Run button in Android Studio (green arrow). In the popup, you may either:
     1. Select a connected phone, like one of our NExus 5x test phones
     1. select Create New Emulator. Select a phone (e.g., Nexus 5x). On the next page, select an API Level (e.g., Lollipop, 22). It may take some time to download and start the emulator.
