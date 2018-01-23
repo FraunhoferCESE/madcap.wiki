@@ -30,14 +30,14 @@ This probe **has** an **initial probe** being created every time when the `DataC
 ### ForegroundBackgroundEventsProbe
 data:
 
-* `eventType`: `int` - the type of the event see [[ForegroundBackgroundActivity Probe]]
+* `eventType`: `int` - the type of the event see [[ForegroundBackgroundActivity Probe]] (now in Background, now in Foreground, etc)
 * `packageName`: `String` - the name of the package.
 * `className`: `String` - the type of the class.
-* `accuracy`: `double` - the accuracy
+* `accuracy`: `double` - the accuracy differs between API levels because the methods how to get the events are different.
 
 Represents the change of an app coming to the foreground or background.
 
-This probe is **event driven** what means that every time the state changes, a new probe gets created.
+This probe is **event driven** that means that every time the state changes, a new probe gets created.
 
 This probe **has no initial probe** being created every time when the `DataCollectionService` starts.
 
@@ -45,7 +45,7 @@ This probe **has no initial probe** being created every time when the `DataColle
 ### HeadphoneProbe
 data:
 
-* `plugState`: `String` - either PLUGGED or UNPLUGGED.
+* `plugState`: `String` - either PLUGGED, UNPLUGGED or UNKNOWN.
 
 Represents an event that a headphone was plugged or unplugged into the headphone jack.
 
@@ -68,7 +68,7 @@ This probe **has** an **initial probe** being created every time when the `DataC
 data:
 
 * `kind`: `String` - the volume property which has changed. Can be ALARM, DTMF, MUSIC, NOTIFICATION, RING, VOICEMAIL or SYSTEM.
-* `volume`: `int` - the new volume of the volume property
+* `volume`: `int` - the new volume of the volume property [0-100]
 
 Represents an event that the volume of a property changed
 
@@ -80,11 +80,11 @@ This probe **has no initial probe**.
 ### BluetoothConnectionProbe
 data:
 
-* `state`: `String` - the state of the handled connection.
+* `state`: `String` - the state of the handled connection.Possible states are DISCONNECTED, CONNECTING, CONNECTED, DISCONNECTING and UNKNOWN.
 * `foreignAddress`: `String` - the address of the connected device if available.
 * `foreignName`: `String` - the name of the connected device if available.
 
-Represents an event regarding a bluetooth connection occured.
+Represents an event regarding a bluetooth connection that occured. This probe represents the state of the bluetooth connection on the device, possible states are DISCONNECTED, CONNECTING, CONNECTED, DISCONNECTING and UNKNOWN.
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -93,9 +93,9 @@ This probe **has no initial probe**.
 ### BluetoothDiscoveryProbe
 data:
 
-* `state`: `String` - the state of the bluetooth discovery.
+* `state`: `String` - the state of the bluetooth discovery. Possible states are STARTED, FINISHED and UNKNOWN.
 
-Represents an event regarding a bluetooth discovery like the device is discovering other bluetooth devices or stopped.
+Represents an event regarding a bluetooth discovery like the device is discovering other bluetooth devices or stopped. The device is either discovering devices or finished and not looking for new devices.
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -104,9 +104,9 @@ This probe **has no initial probe**.
 ### BluetoothRequestProbe
 data:
 
-* `kind`: `String` - the kind of bluetooth request.
+* `kind`: `String` - the kind of bluetooth request. Possible discoverability states: DISCOVERABLE, ENABLE and UNKNOWN.
 
-Represents an event that a third party app requested bluetooth capabilities from the bluetooth manager.
+Represents an event that a third party app requested bluetooth capabilities from the bluetooth manager. The bluethooth device states are discoverable, enable or unknown. If the state is discoverable, then the device can be discovered by third party apps. If the state is enable, then the device can't be discovered by third party apps. 
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -115,9 +115,9 @@ This probe **has no initial probe**.
 ### BluetoothScanModeProbe
 data:
 
-* `state`: `String` - the state of the bluetooth adapter regarding interfaces to other devices. Might be INVISIBLE, INVISIBLE BUT CONNECTABLE or VISIBLE.
+* `state`: `String` - the state of the bluetooth adapter regarding interfaces to other devices. Might be INVISIBLE, INVISIBLE BUT CONNECTABLE, VISIBLE or UNKNOWN.
 
-Represents an event that the bluetooth adapter changed its state regarding scannability.
+Represents an event that the bluetooth adapter changed its state regarding scannability. How other devices see our device, f.x our device might be invisible to other devices. 
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -126,7 +126,7 @@ This probe **has no initial probe**.
 ### BluetoothStateProbe
 data:
 
-* `state`: `String` - the state of the bluetooth adapter in general. Might be STATE_OFF, STATE_TURNING_ON, STATE_ON or STATE_TURNING_OFF.
+* `state`: `String` - the state of the bluetooth adapter in general. Might be STATE_OFF, STATE_TURNING_ON, STATE_ON, STATE_TURNING_OFF or INVALID.
 
 Represents an event that the bluetooth adapter changed its general state.
 
@@ -140,7 +140,7 @@ data:
 * `name`: `String` - the configured bluetooth name other devices get shown to identify the bluetooth device.
 * `address`: `String` - the bluetooth adapter's address.
 
-Represents an event that static attributes of the bluetooth manager have changed.
+Represents an event that static attributes of the bluetooth manager have changed. The user can configure the name, something like "Bob's phone". 
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -168,7 +168,7 @@ This probe **has an initial probe**.
 ### LocationServiceProbe
 data:
 
-* `locationServiceStatus`: `String` - the status, showing if location services are enabled or disabled.
+* `locationServiceStatus`: `String` - the status, possible status is ON, OFF and NO_PROVIDER.
 
 Represents an event that location service status has changed.
 
@@ -180,9 +180,9 @@ This probe **has an initial probe**.
 ### CallStateProbe
 data:
 
-* `state`: `String` - the state of the call function. IDLE, RINING, OFFHOOK or UNKNOWN.
+* `state`: `String` - the state of the call function. IDLE, RINGING, OFFHOOK or UNKNOWN.
 
-Represents an event that the call state changed.
+Represents an event that the call state changed. Idle means that the phone is not doing anything and is available for calls. Phone is off-hook when the handset is lifted off the base of a stationary phone and therefore it's not available for calls. 
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -191,12 +191,12 @@ This probe **has no initial probe**.
 ### CellLocationProbe
 data:
 
-* `cellType`: `String` - the type of the cell tower. CDMA, GRSM etc.
+* `cellType`: `String` - the type of the cell tower. CDMA, GRSM, SIP, NONE and UNKNOWN.
 * `areaCode`: `String` - the area code of a CDMA tower.
 * `lat`: `double` - the latitude of an GRSM tower.
 * `lng`: `double` - the longitude of an GRSM tower.
 
-Represents an event for the current location of the connected cell tower. Gets created when that changes.
+Represents an event for the current location of the connected cell tower. Gets created when that changes. CDMA (Code Division Multiple Access) and GSM (Global System for Mobiles) are shorthand for the two major radio systems used in cell phones. Both acronyms tend to group together a bunch of technologies run by the same entities. The Session Initiation Protocol (SIP) is a communications protocol for signaling and controlling multimedia communication sessions in applications of Internet telephony for voice and video calls.
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -205,7 +205,7 @@ This probe **has no initial probe**.
 ### CellProbe
 data:
 
-* `state`: `String` - the state of the cell provider.
+* `state`: `String` - the state of the cell provider. Possible states are CONNECTED, DISCONNECTED, CONNECTING, DISCONNECTING and UNKNOWN.
 
 Represents an event for and change the cell providers properties.
 
@@ -216,10 +216,10 @@ This probe **has an initial probe**.
 ### MSMSProbe
 data:
 
-* `action`: `String` - the action type.
+* `action`: `String` - the action type. Possible types are: SMS_RECEIVED_TEXT_BASED, SMS_RECEIVED_DATA_BASED, CELL_BROADCAST_RECEIVED, SMS_REJECTED, MMS_RECEIVED, MMS_CONTENT_CHANGED and UNKNOWN. 
 * `extra`: `String` - the additional extra information.
 
-Represents an event related to SMS or MMS capabilities of the phone.
+Represents an event related to SMS or MMS capabilities of the phone. Probe for capturing SMS and MMS events. 
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -228,10 +228,11 @@ This probe **has no initial probe**.
 ### NetworkProbe
 data:
 
-* `state`: `String` - the state of the network connection
-* `info`: `String` - further information to the network connection if available.
+* `state`: `String` - the state of the network connection. 
+* `info`: `String` - further information to the network connection if available. 
 
-Represents an event related to the general networking capabilities of the device.
+Represents an event related to the general networking capabilities of the device. The network is either NOT_CONNECTED or CONNECTED.
+
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -240,9 +241,9 @@ This probe **has an initial probe**.
 ### NFCProbe
 data:
 
-* `state`: `String` - the state of the NFC adapter.
+* `state`: `String` - the state of the NFC adapter. Possible states are ENABLED, DISABLED, TURNING_ON, TURNING_OFF and UNKNOWN. 
 
-Represents an event related to state changes of the NFC provider.
+Represents an event related to state changes of the NFC provider. Near Field Communication (NFC) is a short-range wireless connectivity standard that uses magnetic field induction to enable communication between devices when they're touched together, or brought within a few centimeters of each other.
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -251,10 +252,10 @@ This probe **has no initial probe**.
 ### TelecomServiceProbe
 data:
 
-* `service`: `String` - the state of the service. IN_SERVICE, EMERGENCY_CALLS_ONLY etc.
-* `roaming`: `String` - the roaming status.
+* `service`: `String` - the state of the service. STATE_IN_SERVICE, STATE_OUT_OF_SERVICE, STATE_EMERGENCY_ONLY or STATE_POWER_OFF.
+* `roaming`: `String` - the roaming status. ROAMING or NO_ROAMING. 
 
-Represents an event related to changes of the telecom provider.
+Represents an event related to changes of the telecom provider. Representing the telecom (voice/text) service state.
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -263,10 +264,10 @@ This probe **has no initial probe**.
 ## WiFiProbe
 data:
 
-* `state`: `String` - the state of the WiFi adapter.
+* `state`: `String` - the state of the WiFi adapter. ENABLED, DISABLED, ENABLING, DISABLING or UNKNOWN.
 * `ssid`: `String` - the ssid of the WiFi adpter's currently connected network.
-* `networkSecurity`: `String` - the security stateus (WPA, WPA2, none, etc.) of the WiFi adpter's currently connected network.
-* `ip`: `String` - the ip address of the WiFi adapter's currently connected network.
+* `networkSecurity`: `String` - the security status (WPA, WPA2, WEB, OPEN) of the WiFi adpter's currently connected network.
+* `ipAddress`: `String` - the ip address of the WiFi adapter's currently connected network.
 * `networkState`: `String` - the state of the WiFi adpter's currently connected network.
 
 Represents an change related to the WiFi capabilities of the device.
@@ -279,7 +280,7 @@ This probe **has an initial probe**.
 ### ChargingProbe
 data:
 
-* `charging`: `String` - the way the device is charging. Might be NONE, AC, USB or WIRELESS.
+* `charging`: `String` - the way the device is charging. Might be NONE, AC, USB, WIRELESS or UNKNOWN.
 
 Represents an event related to changes to the charging state.
 
@@ -290,7 +291,7 @@ This probe **has no initial probe**.
 ### PowerProbe
 data:
 
-* `remainingPower`: `double` - the remaining power in %.
+* `remainingPower`: `double` - the remaining power in % [0-100].
 * `voltage`: `double` - the voltage in mV.
 * `temperature`: `double` - the temperature in celsisus.
 * `health`: `double` - the health like encoded in https://developer.android.com/reference/android/os/BatteryManager.html.
@@ -318,9 +319,10 @@ This probe **has an initial probe**.
 ### DockStateProbe
 data:
 
-* `state`: `String` - the state of the airplane mode. ON or OFF.
+* `state`: `String` - the dock states are DOCKED, NOT_DOCKED and UNKNOWN.
+* `state`: `String` - the dock kinds are CAR and DESK.
 
-Represents an event related to changes to the airplane mode
+Represents an event related to changes to the docking state. 
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -342,7 +344,7 @@ data:
 
 * `method`: `String` - the main input method. Might be the keyboard layout of the virtual keyboard or the name for an additional physical keyboard.
 
-Represents an event related to changes to the main input method.
+Represents an event related to changes to the main input method. input methods f.x keyboard english, keyboard german, voice to text.
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -384,6 +386,15 @@ This probe is **only created when the DataCollection starts**.
 
 This probe **has an initial probe**.
 
+### SystemUptimeProbe
+data:
+
+* `state`: `String` - Possible states are either SHUTDOWN or BOOT_COMPLETE.
+
+Captures the time of the boot completed or a shutdown. 
+
+This probe is **event driven** what means that every time the state changes, a new probe gets created.
+
 ### TimeChangedProbe
 data:
 
@@ -411,7 +422,7 @@ data:
 
 * `presence`: `String` - the user presence.
 
-Records, when the user unlocks his phone and is then present.
+Records, when the user starts using it's phone, when he unlocks the phone then he is present. 
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
