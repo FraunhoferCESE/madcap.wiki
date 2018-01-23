@@ -84,7 +84,7 @@ data:
 * `foreignAddress`: `String` - the address of the connected device if available.
 * `foreignName`: `String` - the name of the connected device if available.
 
-Represents an event regarding a bluetooth connection that occured. This probe represents the state of the bluetooth connection on the device, possible states are DISCONNECTED, CONNECTING, CONNECTED, DISCONNECTING and UNKNOWN.
+Represents an event regarding a bluetooth connection that occured.
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
@@ -117,7 +117,7 @@ data:
 
 * `state`: `String` - the state of the bluetooth adapter regarding interfaces to other devices. Might be INVISIBLE, INVISIBLE BUT CONNECTABLE, VISIBLE or UNKNOWN.
 
-Represents an event that the bluetooth adapter changed its state regarding scannability. How other devices see our device, f.x our device might be invisible to other devices. 
+Represents an event that the bluetooth adapter changed its state regarding scannability. How and if other devices see our device through bluetooth.
 
 This probe is **event driven** what means that every time the state changes, a new probe gets created.
 
