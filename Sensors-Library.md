@@ -64,7 +64,7 @@ This probe is **event driven** what means that every time the state changes, a n
 
 This probe **has** an **initial probe** being created every time when the `DataCollectionService` starts.
 
-### VolumeProbe
+### VolumeProbe(VolumeEntry)
 data:
 
 * `kind`: `String` - the volume property which has changed. Can be ALARM, DTMF, MUSIC, NOTIFICATION, RING, VOICEMAIL or SYSTEM.
