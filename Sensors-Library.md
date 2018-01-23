@@ -266,7 +266,7 @@ data:
 
 * `state`: `String` - the state of the WiFi adapter. ENABLED, DISABLED, ENABLING, DISABLING or UNKNOWN.
 * `ssid`: `String` - the ssid of the WiFi adpter's currently connected network.
-* `networkSecurity`: `String` - the security status (WPA, WPA2, WEB, OPEN) of the WiFi adpter's currently connected network.
+* `networkSecurity`: `String` - the security status (WPA, WPA2, WEP, OPEN) of the WiFi adpter's currently connected network.
 * `ipAddress`: `String` - the ip address of the WiFi adapter's currently connected network.
 * `networkState`: `String` - the state of the WiFi adpter's currently connected network.
 
